@@ -1,0 +1,62 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/did/v1",
+    "https://identity.nvo987.us/context/v1"
+  ],
+  "id": "https://identity.nvo987.us/.well-known/did-metadata.json",
+  "did": "did:web:identity.nvo987.us",
+  "controller": "did:web:identity.nvo987.us",
+  "created": "2026-06-28T11:53:10Z",
+  "updated": "2026-12-13T11:52:00Z",
+  "versionId": "1.0.0",
+  "deactivated": false,
+  "canonicalId": "did:web:identity.nvo987.us",
+  "entity": {
+    "name": "Nicholas Van-Orton",
+    "brand": "NVO987",
+    "organization": "NVO987 – Culture Visuelle Moderne et Contemporaine",
+    "organizationType": "French cultural and research association",
+    "ecosystem": "NEXARIUM",
+    "jurisdiction": "France",
+    "headquarters": "Paris",
+    "country": "France"
+  },
+  "didDocumentLocation": "https://identity.nvo987.us/.well-known/did.json",
+  "verificationMethods": [
+    "did:web:identity.nvo987.us#identity-key",
+    "did:web:identity.nvo987.us#ethereum",
+    "did:web:identity.nvo987.us#ethereum2"
+  ],
+  "linkedResources": {
+    "dcat": "https://identity.nvo987.us/dcat.json",
+    "credentials": "https://identity.nvo987.us/credentials/",
+    "kellycode": "https://kellycode.us/kellycode.jsonld",
+    "frenchRegistry": "https://annuaire-entreprises.data.gouv.fr/entreprise/nvo987-culture-visuelle-moderne-et-contemporaine-102148160",
+    "sirene": "https://nvo987.fr/documents/sirene.pdf",
+    "joafe": "https://nvo987.fr/documents/JOAFE_PDF_Unitaire_20260010_01704.pdf",
+    "dapIdentity": "https://nvo987.fr/documents/nicholas-van-orton_20260628115310.pdf",
+    "associationPresentation": "https://nvo987.fr/documents/NVO987_Association_Presentation_FR.pdf"
+  },
+  "identifiers": {
+    "orcid": "0009-0007-4628-1871",
+    "personIsni": "0000000529640885",
+    "organizationIsni": "0000000530813464",
+    "openLibrary": "OL45758706W",
+    "issns": [
+      "3131-3272",
+      "3131-3213"
+    ],
+    "isbns": [
+      "978-615-83133-0-8",
+      "978-615-83133-5-3"
+    ]
+  },
+  "counts": {
+    "alsoKnownAs": 52,
+    "softwareHeritage": 8,
+    "researchProfiles": 24,
+    "web3Identities": 5,
+    "verificationMethods": 3,
+    "services": 61
+  }
+}
