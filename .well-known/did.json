@@ -202,7 +202,7 @@
 	{
   "id": "#did-metadata",
   "type": "DIDMetadataService",
-  "serviceEndpoint": "https://identity.nvo987.us/did-metadata.json"
+  "serviceEndpoint": "https://identity.nvo987.us/.well-known/did-metadata.json"
 	},
 	{
       "id": "#academia",
