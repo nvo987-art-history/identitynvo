@@ -416,7 +416,7 @@
     {
       "id": "#bluesky",
       "type": "SocialService",
-      "serviceEndpoint": "https://bluesky.nvo987.us"
+      "serviceEndpoint": "https://bsky.app/profile/nvo987.us"
     },
     {
     "id": "#carte-culturelle",
