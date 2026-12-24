@@ -387,7 +387,7 @@
 	{
     "id": "#nvo987-culture-visuelle-moderne-et-contemporaine-substack",
     "type": "PublicationService",
-    "serviceEndpoint": "",
+    "serviceEndpoint": "https://nvo987.substack.com",
     "issn": "3131-3744",
     "title": "NVO987-Culture visuelle moderne et contemporaine (Site web)"
 	}, 
@@ -437,9 +437,9 @@
     "serviceEndpoint": "https://isni.org/isni/0000000530813464"
 	}, 
     {
-      "id": "#valoriax",
-      "type": "TransparencyService",
-      "serviceEndpoint": "https://valoriax.nvo987.fr"
+    "id": "#valoriax",
+    "type": "TransparencyService",
+    "serviceEndpoint": "https://valoriax.nvo987.fr"
     },
 	{
     "id": "#french-registry",
