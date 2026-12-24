@@ -267,71 +267,41 @@
   {
     "id": "#research-publication-03",
     "type": "ResearchPublicationService",
-    "serviceEndpoint": "https://doi.org/10.17605/OSF.IO/TRFKG",
-    "title": "Civilizational Interpretive Ratio"
-  },
-  {
-    "id": "#research-publication-04",
-    "type": "ResearchPublicationService",
     "serviceEndpoint": "https://doi.org/10.5281/ZENODO.22347668",
     "title": "Color as a Generative Principle in the Work of Sonia Delaunay"
   },
   {
-    "id": "#research-publication-05",
+    "id": "#research-publication-04",
     "type": "ResearchPublicationService",
     "serviceEndpoint": "https://doi.org/10.5281/ZENODO.22204421",
     "title": "Children's Color Acquisition Across Cultural Environments in the Age of Algorithms"
   },
   {
-    "id": "#research-publication-06",
-    "type": "ResearchPublicationService",
-    "serviceEndpoint": "https://doi.org/10.17605/OSF.IO/AVZC9",
-    "title": "Children’s Color Acquisition Across Cultural Environments in the Age of Algorithms"
-  },
-  {
-    "id": "#research-publication-07",
+    "id": "#research-publication-05",
     "type": "ResearchPublicationService",
     "serviceEndpoint": "https://doi.org/10.5281/ZENODO.22029825",
     "title": "The Role of Color in Pedagogical and Learning Environments and Children's Perception"
   },
   {
-    "id": "#research-publication-09",
+    "id": "#research-publication-06",
     "type": "ResearchPublicationService",
     "serviceEndpoint": "https://doi.org/10.17613/802RD-BJR69",
     "title": "Color as a Generative Principle in the Work of Sonia Delaunay"
   },
   {
-    "id": "#research-publication-10",
-    "type": "ResearchPublicationService",
-    "serviceEndpoint": "https://doi.org/10.17613/Q8WEV-1CV44",
-    "title": "A szín mint generatív elv Sonia Delaunay életművében – EPUB kiadás"
-  },
-  {
-    "id": "#research-publication-11",
+    "id": "#research-publication-07",
     "type": "ResearchPublicationService",
     "serviceEndpoint": "https://doi.org/10.17613/zarwd-m2r73",
     "title": "A szín mint generatív elv Sonia Delaunay életművében"
   },
   {
-    "id": "#research-publication-12",
+    "id": "#research-publication-08",
     "type": "ResearchPublicationService",
     "serviceEndpoint": "https://doi.org/10.17613/y22fc-g0f98",
     "title": "A szín mint generatív elv Sonia Delaunay életművében"
   },
   {
-    "id": "#research-publication-13",
-    "type": "ResearchPublicationService",
-    "serviceEndpoint": "https://doi.org/10.17605/OSF.IO/9JVPd",
-    "title": "Color as a Generative Principle in the Work of Sonia Delaunay: Research Project"
-  },
-  {
-    "id": "#research-publication-14",
-    "type": "ResearchPublicationService",
-    "serviceEndpoint": "https://doi.org/10.17605/OSF.IO/CDEKP",
-    "title": "Interdisciplinary Framework for Color Theory in Algorithmic Image Production"
-  },
-  {
-    "id": "#research-publication-15",
+    "id": "#research-publication-09",
     "type": "ResearchPublicationService",
     "serviceEndpoint": "https://doi.org/10.2139/ssrn.6131506",
     "title": "Interdisciplinary Foundation Edition"
