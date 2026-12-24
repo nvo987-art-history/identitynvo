@@ -206,7 +206,7 @@
     {
       "id": "#person",
       "type": "PersonService",
-      "serviceEndpoint": "https://person.nvo987.us" 
+      "serviceEndpoint": "https://nvo987.us/about.html" 
     },
 	{
       "id": "#github",
@@ -293,12 +293,6 @@
     "type": "ResearchPublicationService",
     "serviceEndpoint": "https://doi.org/10.5281/ZENODO.22029825",
     "title": "The Role of Color in Pedagogical and Learning Environments and Children's Perception"
-  },
-  {
-    "id": "#research-publication-08",
-    "type": "ResearchPublicationService",
-    "serviceEndpoint": "https://doi.org/10.17605/OSF.IO/WZB5A",
-    "title": "The Role of Color in Pedagogical and Learning Environments and Children’s Perception"
   },
   {
     "id": "#research-publication-09",
