@@ -385,7 +385,7 @@
     "serviceEndpoint": "https://sha512.nvo987.us/"
     },
     {
-	  "id": "NexariumCryptographicMailSigner",
+	  "id": "#nexarium-cryptographic-mail-signer", 
 	  "type": "SoftwareService",
 	  "serviceEndpoint": "https://startup-layer.nvo987.us/"
 	},
