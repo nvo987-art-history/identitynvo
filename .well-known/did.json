@@ -291,7 +291,7 @@
   {
     "id": "#research-publication-07",
     "type": "ResearchPublicationService",
-    "serviceEndpoint": "https://doi.org/10.2139/ssrn.6131506",
+    "serviceEndpoint": "https://doi.org/10.5281/zenodo.18762711",
     "title": "Interdisciplinary Foundation Edition"
   }, 
 	{
