@@ -385,11 +385,11 @@
     "title": "Sites UNESCO en France"
 	},
 	{
-    "id": "#sites-unesco-en-france",
+    "id": "#nvo987-culture-visuelle-moderne-et-contemporaine-substack",
     "type": "PublicationService",
-    "serviceEndpoint": "https://unesco-fr.nvo987.eu",
-    "issn": "3131-3213",
-    "title": "Sites UNESCO en France"
+    "serviceEndpoint": "",
+    "issn": "3131-3744",
+    "title": "NVO987-Culture visuelle moderne et contemporaine (Site web)"
 	}, 
     {
       "id": "#civilizational",
