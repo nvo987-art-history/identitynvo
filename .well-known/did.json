@@ -452,6 +452,11 @@
       "id": "#india-did",
       "type": "InternationalIdentityService",
       "serviceEndpoint": "https://did.ai.in"
+    },
+    {
+      "id": "did:web:identity.nvo987.us#status",
+      "type": "StatusService",
+      "serviceEndpoint": "https://identity.nvo987.us/credentials/status.json"
     }
   ]
 }
