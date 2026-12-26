@@ -188,7 +188,7 @@
     {
       "id": "#person",
       "type": "PersonService",
-      "serviceEndpoint": "https://nvo987.us/about.html"
+      "serviceEndpoint": "https://nvo987.us"
     },
     {
       "id": "#github",
