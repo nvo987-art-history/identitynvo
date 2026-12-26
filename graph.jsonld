@@ -515,7 +515,7 @@
       "@id": "https://identity.nvo987.us/dataset/#dataset",
       "name": "NVO987 Decentralized Identity Dataset",
       "description": "A machine-readable identity, verification, and cryptographic dataset associated with Nicholas Van-Orton and NVO987.",
-      "url": "https://identity.nvo987.us/dataset/",
+      "url": "https://identity.nvo987.us/dataset/dataset.json",
       "identifier": [
         "https://identity.nvo987.us/dataset/",
         "did:web:identity.nvo987.us"
